@@ -1,60 +1,62 @@
+<p align="right"><strong>English</strong> | <a href="https://github.com/SEMA-Lab/.github/blob/main/profile/README.pt-BR.md">Português</a></p>
+
 # SEMA-Lab
 
-**Do dado ao significado: engenharia de contexto como evolução da engenharia de dados.**
+**From data to meaning: context engineering as the evolution of data engineering.**
 
 <p align="center">
-  <img src="./img/anfora-bm-1899-0721-3.jpg" alt="Ânfora ática de figuras negras: à direita, Aquiles se curva diante do túmulo de Pátroclo, um monte branco arredondado com uma serpente, sobre o qual paira o espírito do herói, armado e em miniatura" width="460">
+  <img src="./img/anfora-bm-1899-0721-3.jpg" alt="Attic black-figure amphora: on the right, Achilles bends down before the tomb of Patroclus, a rounded white mound with a snake, over which hovers the hero's spirit, armed and in miniature" width="460">
 </p>
 <p align="center"><sub>
-<strong>Aquiles junto ao <em>sēma</em> de Pátroclo.</strong> O <em>sēma</em> é o monte branco arredondado, à direita; sobre ele paira o espírito do herói.<br>
-Ânfora ática de figuras negras, Pintor de Príamo, c. 520–510 a.C. <a href="https://www.britishmuseum.org/collection/object/G_1899-0721-3">British Museum, inv. 1899,0721.3</a>.<br>
-Fotografia: ArchaiOptix / <a href="https://commons.wikimedia.org/wiki/File:Priamos_Painter_-_ABV_330_2_-_dragging_of_Hektor%C2%B4s_corpse_-_amazons_-_London_BM_1899-0721-3_-_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>, reduzida.
+<strong>Achilles at the <em>sēma</em> of Patroclus.</strong> The <em>sēma</em> is the rounded white mound on the right; the hero's spirit hovers over it.<br>
+Attic black-figure amphora, Priam Painter, c. 520–510 BC. <a href="https://www.britishmuseum.org/collection/object/G_1899-0721-3">British Museum, inv. 1899,0721.3</a>.<br>
+Photograph: ArchaiOptix / <a href="https://commons.wikimedia.org/wiki/File:Priamos_Painter_-_ABV_330_2_-_dragging_of_Hektor%C2%B4s_corpse_-_amazons_-_London_BM_1899-0721-3_-_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, resized.
 </sub></p>
 
-## Por que "Sema"
+## Why "Sema"
 
-Em grego antigo, **σῆμα** (*sēma*) é o sinal. É também o túmulo do herói: o monte coberto de pedras que se vê de longe e obriga quem passa a perguntar quem está ali.
+In ancient Greek, **σῆμα** (*sēma*) means sign. It also means the tomb of a hero: the stone-covered mound that can be seen from afar and makes passers-by ask who lies there.
 
-Na *Ilíada*, Heitor imagina um navegante do futuro diante de um desses túmulos: "Este é o *sēma* de um homem que morreu há muito tempo" [1]. A pedra sozinha não diz nada. Ela vira *sēma* quando alguém sabe lê-la.
+In the *Iliad*, Hector imagines a sailor of the future looking at one of these tombs: "This is the tomb [*sēma*] of a man who died a long time ago" [1]. The stone alone says nothing. It becomes a *sēma* when someone knows how to read it.
 
-O mesmo vale para a pintura. Na ânfora acima, Aquiles se curva junto ao túmulo de Pátroclo, para onde arrastou o corpo de Heitor [2]. A Hydria de Münster, um vaso da mesma época, traz a mesma história [3]. Sobre ela, o helenista Gregory Nagy observa que a própria pintura poderia ser chamada, em grego, de *sēma*, tal como o túmulo de um herói [4]. Onde vemos um vaso, um grego podia ver um sinal. Para Nagy, o túmulo pintado na hydria é até "um 'sinal' do próprio significado" [5].
+The same is true of painting. On the amphora above, Achilles bends down beside the tomb of Patroclus, to which he has dragged Hector's body [2]. The Münster Hydria, a vase from the same period, tells the same story [3]. Of that vase, the Hellenist Gregory Nagy writes that "this picture could be called in Greek a *sēma*, just as the tomb of a hero could be called a *sēma*" [4]. Where we see a vase, a Greek could see a sign. For Nagy, the tomb painted on the hydria is even "a 'sign' of meaning itself" [5].
 
-Dessa raiz vêm **semântica**, **semiótica** e **semáforo** [6][7].
+From this root come **semantics**, **semiotics** and **semaphore** [6][7].
 
-Um dado sem contexto é uma pedra no caminho. Nosso trabalho é fazer dele um *sēma*.
+Data without context is a stone by the road. Our work is to make it a *sēma*.
 
-## De onde viemos, para onde vamos
+## Where we come from, where we are going
 
 ```mermaid
 flowchart LR
-    A[Banco de dados] --> B[Engenharia de dados] --> C[Governança de dados] --> D[Engenharia de contextos<br/>e significados]
-    D --> E[Modelos e agentes de IA]
-    D --> F[Gestão do conhecimento<br/>com grafos]
+    A[Databases] --> B[Data engineering] --> C[Data governance] --> D[Engineering of contexts<br/>and meanings]
+    D --> E[AI models and agents]
+    D --> F[Knowledge management<br/>with graphs]
 ```
 
-| Etapa | A pergunta |
+| Stage | The question |
 |---|---|
-| Banco de dados | Onde o dado está guardado? |
-| Engenharia de dados | Como ele chega, íntegro e a tempo? |
-| Governança de dados | De quem é, quem pode usar e o que quer dizer? |
-| Engenharia de contextos e significados | O que uma pessoa ou um modelo precisa saber para interpretá-lo bem? |
+| Databases | Where is the data stored? |
+| Data engineering | How does it arrive, intact and on time? |
+| Data governance | Whose is it, who may use it, and what does it mean? |
+| Engineering of contexts and meanings | What does a person or a model need to know to interpret it well? |
 
-Na última etapa, o significado é incorporado **em** modelos, por ajuste fino e contexto, e **como** modelos, em ontologias, grafos e critérios de decisão.
+In the last stage, meaning is built **into** models, through fine-tuning and context, and **as** models, in ontologies, graphs and decision criteria.
 
-## Pesquisas em andamento
+## Ongoing research
 
-- **Engenharia de contexto:** fundamentos, medidas e governança do que se entrega a um modelo.
-- **Dados sensíveis em português:** detecção de informação identificável e ensaios com dados sintéticos.
-- **Agentes locais sobre dados públicos:** modelos pequenos, na própria máquina, que respondem a perguntas com consultas verificáveis.
-- **Modelos de decisão e roteamento:** qual modelo usar em cada tarefa, considerando custo, qualidade e sigilo.
-- **Grafos e conhecimento:** indexação de acervos em grafos e aprendizado sobre dados relacionais.
+- **Context engineering:** foundations, measures and governance of what is given to a model.
+- **Sensitive data in Portuguese:** detection of identifiable information and trials with synthetic data.
+- **Local agents over public data:** small models, running on one's own machine, that answer questions with verifiable queries.
+- **Decision models and routing:** which model to use for each task, considering cost, quality and confidentiality.
+- **Graphs and knowledge:** indexing collections as graphs, and learning over relational data.
 
-## Referências
+## References
 
-1. HOMERO. *Ilíada* VII, 87–91. In: NAGY, Gregory (ed. geral). *The Ancient Greek Hero in 24 Hours: Sourcebook*. Center for Hellenic Studies; HarvardX, versão de 15 dez. 2020, p. 71 do PDF. Tradução nossa, a partir do inglês. O túmulo coberto de grandes pedras é o de Heitor: *Ilíada* XXIV, 797–801, p. 264.
-2. BRITISH MUSEUM. [Ânfora 1899,0721.3](https://www.britishmuseum.org/collection/object/G_1899-0721-3). Descrição da cena: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Priamos_Painter_-_ABV_330_2_-_dragging_of_Hektor%C2%B4s_corpse_-_amazons_-_London_BM_1899-0721-3_-_03.jpg).
-3. NAGY, Gregory. [An Apobatic Moment for Achilles as Athlete at the Festival of the Panathenaia](https://chs.harvard.edu/curated-article/gregory-nagy-an-apobatic-moment-for-achilles-as-athlete-at-the-festival-of-the-panathenaia). Center for Hellenic Studies, ilustração 2. Datação: [Beazley Archive, vaso 351201](https://www.carc.ox.ac.uk/record/34613F46-AF67-4634-B17B-1C95E192792B).
-4. NAGY, Gregory. [The Ancient Greek Hero in 24 Hours](https://continuum.fas.harvard.edu/the-ancient-greek-hero-in-24-hours-abridged-2018-09-01), versão resumida on-line, 8§4.
-5. *Ibid.*, 8§51. Tradução nossa.
-6. NAGY, Gregory. "The Sign of the Hero: A Prologue to the *Hērōikos* of Philostratus". In: *Sourcebook* (ref. 1), p. 1011–1013: liga o verbo *sēmainein*, "dar um sinal, significar", a *semantics*.
-7. Wiktionary, verbetes [semantics](https://en.wiktionary.org/wiki/semantics), [semiotics](https://en.wiktionary.org/wiki/semiotics) e [semaphore](https://en.wiktionary.org/wiki/semaphore).
+1. HOMER. *Iliad* VII, 87–91. In: NAGY, Gregory (general ed.). *The Ancient Greek Hero in 24 Hours: Sourcebook*. Center for Hellenic Studies; HarvardX, version of 15 Dec. 2020, p. 71 of the PDF. The tomb covered with great stones is Hector's: *Iliad* XXIV, 797–801, p. 264.
+2. BRITISH MUSEUM. [Amphora 1899,0721.3](https://www.britishmuseum.org/collection/object/G_1899-0721-3). Description of the scene: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Priamos_Painter_-_ABV_330_2_-_dragging_of_Hektor%C2%B4s_corpse_-_amazons_-_London_BM_1899-0721-3_-_03.jpg).
+3. NAGY, Gregory. [An Apobatic Moment for Achilles as Athlete at the Festival of the Panathenaia](https://chs.harvard.edu/curated-article/gregory-nagy-an-apobatic-moment-for-achilles-as-athlete-at-the-festival-of-the-panathenaia). Center for Hellenic Studies, illustration 2. Dating: [Beazley Archive, vase 351201](https://www.carc.ox.ac.uk/record/34613F46-AF67-4634-B17B-1C95E192792B).
+4. NAGY, Gregory. [The Ancient Greek Hero in 24 Hours](https://continuum.fas.harvard.edu/the-ancient-greek-hero-in-24-hours-abridged-2018-09-01), online abridged version, 8§4.
+5. *Ibid.*, 8§51.
+6. NAGY, Gregory. "The Sign of the Hero: A Prologue to the *Hērōikos* of Philostratus". In: *Sourcebook* (ref. 1), pp. 1011–1013: links the verb *sēmainein*, "to give a sign, to mean", to *semantics*.
+7. Wiktionary, entries [semantics](https://en.wiktionary.org/wiki/semantics), [semiotics](https://en.wiktionary.org/wiki/semiotics) and [semaphore](https://en.wiktionary.org/wiki/semaphore).
