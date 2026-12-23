@@ -47,7 +47,7 @@ In the last stage, meaning is built **into** models, through fine-tuning and con
 
 - **Context engineering:** foundations, measures and governance of what is given to a model.
 - **Sensitive data in Portuguese:** detection of identifiable information and trials with synthetic data.
-- **Local agents over public data:** small models, running on one's own machine, that answer questions with verifiable queries.
+- **Local agents over public data:** small models, running on one's own machine, that answer questions with verifiable queries. Open repository: [labor-data-spark-agent](https://github.com/SEMA-Lab/labor-data-spark-agent), on the Brazilian formal labor market.
 - **Decision models and routing:** which model to use for each task, considering cost, quality and confidentiality.
 - **Graphs and knowledge:** indexing collections as graphs, and learning over relational data.
 

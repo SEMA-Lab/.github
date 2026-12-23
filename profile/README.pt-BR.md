@@ -47,7 +47,7 @@ Na última etapa, o significado é incorporado **em** modelos, por ajuste fino e
 
 - **Engenharia de contexto:** fundamentos, medidas e governança do que se entrega a um modelo.
 - **Dados sensíveis em português:** detecção de informação identificável e ensaios com dados sintéticos.
-- **Agentes locais sobre dados públicos:** modelos pequenos, na própria máquina, que respondem a perguntas com consultas verificáveis.
+- **Agentes locais sobre dados públicos:** modelos pequenos, na própria máquina, que respondem a perguntas com consultas verificáveis. Repositório aberto: [labor-data-spark-agent](https://github.com/SEMA-Lab/labor-data-spark-agent), sobre o mercado de trabalho formal brasileiro.
 - **Modelos de decisão e roteamento:** qual modelo usar em cada tarefa, considerando custo, qualidade e sigilo.
 - **Grafos e conhecimento:** indexação de acervos em grafos e aprendizado sobre dados relacionais.
 
